@@ -70,7 +70,7 @@ TABLE_FIELD_MAP = {
         "File","Sample Date","Sample Name","pH Value","Total Dissolved Solids @180°C","Nitrite + Nitrate as N","Total Kjeldahl Nitrogen as N","Total Nitrogen as N"
         ,"Total Phosphorus as P","Total Organic Carbon","Biochemical Oxygen Demand","Escherichia coli"
     },
-    "PFAS Solid/Liquid": {
+    "PFAS Liquid": {
         "File","Sample Location","Sample Date","Perfluorobutane sulfonic acid (PFBS)","Perfluoropentane sulfonic acid (PFPeS)","Perfluorohexane sulfonic acid (PFHxS)","Perfluoroheptane sulfonic acid (PFHpS)"
         ,"Perfluorooctane sulfonic acid (PFOS)","Perfluorodecane sulfonic acid (PFDS)","Perfluorobutanoic acid (PFBA)","Perfluoropentanoic acid (PFPeA)","Perfluorohexanoic acid (PFHxA)"
         ,"Perfluoroheptanoic acid (PFHpA)","Perfluorooctanoic acid (PFOA)","Perfluorononanoic acid (PFNA)","Perfluorodecanoic acid (PFDA)","Perfluoroundecanoic acid (PFUnDA)","Perfluorododecanoic acid (PFDoDA)"
@@ -78,6 +78,13 @@ TABLE_FIELD_MAP = {
         ,"N-Methyl perfluorooctane sulfonamidoethanol (MeFOSE)","N-Ethyl perfluorooctane sulfonamidoethanol (EtFOSE)","N-Methyl perfluorooctane sulfonamidoacetic acid (MeFOSAA)","N-Ethyl perfluorooctane sulfonamidoacetic acid (EtFOSAA)"
         ,"4:2 Fluorotelomer sulfonic acid (4:2 FTS)","6:2 Fluorotelomer sulfonic acid (6:2 FTS)","8:2 Fluorotelomer sulfonic acid (8:2 FTS)","10:2 Fluorotelomer sulfonic acid (10:2 FTS)"
         ,"Sum of PFAS","Sum of PFHxS and PFOS","Sum of PFAS (WA DER List)"
+    },
+    "PFAS Solid": {
+        "File","Sample Location","Sample Date","10:2 Fluorotelomer sulfonic acid (10:2 FTS)","4:2 Fluorotelomer sulfonic acid (4:2 FTS)","6:2 Fluorotelomer sulfonic acid (6:2 FTS)","8:2 Fluorotelomer sulfonic acid (8:2 FTS)","N-Ethyl perfluorooctane sulfonamide (EtFOSA)",
+        "N-Ethyl perfluorooctane sulfonamidoacetic acid (EtFOSAA)","N-Ethyl perfluorooctane sulfonamidoethanol (EtFOSE)","N-Methyl perfluorooctane sulfonamide (MeFOSA)","N-Methyl perfluorooctane sulfonamidoacetic acid (MeFOSAA)","N-Methyl perfluorooctane sulfonamidoethanol (MeFOSE)",
+        "Perfluorobutane sulfonic acid (PFBS)","Perfluorobutanoic acid (PFBA)","Perfluorodecane sulfonic acid (PFDS)","Perfluorodecanoic acid (PFDA)","Perfluorododecanoic acid (PFDoDA)","Perfluoroheptane sulfonic acid (PFHpS)","Perfluoroheptanoic acid (PFHpA)",
+        "Perfluorohexane sulfonic acid (PFHxS)","Perfluorohexanoic acid (PFHxA)","Perfluorononane sulfonic acid (PFNS)","Perfluorononanoic acid (PFNA)","Perfluorooctane sulfonamide (FOSA)","Perfluorooctane sulfonic acid (PFOS)","Perfluorooctanoic acid (PFOA)",
+        "Perfluoropentane sulfonic acid (PFPeS)","Perfluoropentanoic acid (PFPeA)","Perfluoropropane sulfonic acid (PFPrS)","Perfluorotetradecanoic acid (PFTeDA)","Perfluorotridecanoic acid (PFTrDA)","Perfluoroundecanoic acid (PFUnDA)","Sum of PFAS","Sum of PFAS (WA DER List)","Sum of PFHxS and PFOS"
     },
     "Spadable": {
         "File","Sample Date","Sample Location","Moisture Content","pH Value","Arsenic","Cadmium","Chromium","Copper","Lead","Nickel","Zinc","Mercury","Selenium","C10 - C14 Fraction"
@@ -92,10 +99,15 @@ TABLE_FIELD_MAP = {
         "File","Sample Date","Sample Name","Suspended Solids (SS)","Total Organic Carbon"
     },
     "BioRemediation Liquid": {
-        "File", "SampleName", "SampleDate", "pH", "TDS", "Arsenic", "Beryllium", "Barium", "Cadmium", "Chromium", "Cobalt", "Copper", "Lead", "Manganese", "Nickel", "Selenium", "Vanadium", "Zinc", "Boron", "Mercury", "AmmoniaAsN", "NitriteAsN"
-        , "NitrateAsN", "NitriteNitrateAsN", "TotalKjeldahlNitrogenasN", "TotalNitrogenasN", "TotalPhosphorusasP", "ChemicalOxygenDemand", "BiochemicalOxygenDemand", "PFPrS", "PFBS", "PFPeS", "PFHxS", "PFHpS", "PFOS", "PFNS", "PFDS", "PFBA", "PFPeA"
-        , "PFHxA", "PFHpA", "PFOA", "PFNA", "PFDA", "PFUnDA", "PFDoDA", "PFTrDA", "PFTeDA", "PFHxDA", "FOSA", "MEFOSA", "ETFOSA", "MEFOSE", "ETFOSE", "MEFOSAA", "ETFOSAA", "FTS42", "FTS62", "FTS82", "FTS102", "SumPFAS", "SUMPFHxSPFOS", "SumPFASWADER"
-        , "Ecoli", "TotalOrganicCarbon"
+        "File","Sample Date","Sample Location","pH Value","Total Dissolved Solids @180°C","Arsenic","Beryllium","Barium","Cadmium","Chromium","Cobalt","Copper","Lead","Manganese","Nickel","Selenium","Vanadium"
+        ,"Zinc","Boron","Mercury","Ammonia as N","Nitrite as N","Nitrate as N","Nitrite + Nitrate as N","Total Kjeldahl Nitrogen as N","Total Nitrogen as N","Total Phosphorus as P","Chemical Oxygen Demand"
+        ,"Biochemical Oxygen Demand","Perfluoropropane sulfonic acid (PFPrS)","Perfluorobutane sulfonic acid (PFBS)","Perfluoropentane sulfonic acid (PFPeS)","Perfluorohexane sulfonic acid (PFHxS)","Perfluoroheptane sulfonic acid (PFHpS)"
+        ,"Perfluorooctane sulfonic acid (PFOS)","Perfluorononane sulfonic acid (PFNS)","Perfluorodecane sulfonic acid (PFDS)","Perfluorobutanoic acid (PFBA)","Perfluoropentanoic acid (PFPeA)","Perfluorohexanoic acid (PFHxA)"
+        ,"Perfluoroheptanoic acid (PFHpA)","Perfluorooctanoic acid (PFOA)","Perfluorononanoic acid (PFNA)","Perfluorodecanoic acid (PFDA)","Perfluoroundecanoic acid (PFUnDA)","Perfluorododecanoic acid (PFDoDA)"
+        ,"Perfluorotridecanoic acid (PFTrDA)","Perfluorotetradecanoic acid (PFTeDA)","Perfluorohexadecanoic acid (PFHxDA)","Perfluorooctane sulfonamide (FOSA)","N-Methyl perfluorooctane sulfonamide (MeFOSA)"
+        ,"N-Ethyl perfluorooctane sulfonamide (EtFOSA)","N-Methyl perfluorooctane sulfonamidoethanol (MeFOSE)","N-Ethyl perfluorooctane sulfonamidoethanol (EtFOSE)","N-Methyl perfluorooctane sulfonamidoacetic acid (MeFOSAA)"
+        ,"N-Ethyl perfluorooctane sulfonamidoacetic acid (EtFOSAA)","4:2 Fluorotelomer sulfonic acid (4:2 FTS)","6:2 Fluorotelomer sulfonic acid (6:2 FTS)","8:2 Fluorotelomer sulfonic acid (8:2 FTS)"
+        ,"10:2 Fluorotelomer sulfonic acid (10:2 FTS)","Sum of PFAS","Sum of PFHxS and PFOS","Sum of PFAS (WA DER List)","Escherichia coli","Total Organic Carbon"
     }
 }
 TEST_CODES = {
@@ -229,7 +241,8 @@ PROJECT_MAP = {
     "Drill Mud Solids": "DMS",
     "Dust Suppression": "Dust Suppression",
     "Environmental Creek Testing": "Environmental Creek",
-    "PFAS Solid/Liquid": "PFAS Solid/Liquid",
+    "PFAS Liquid": "PFAS Liquid",
+    "PFAS Solid": "PFAS Solid",
     "SBR Irr": "Irrigation",
     "Spadable Samples": "Spadable",
     "Stormwater": "Stormwater",
@@ -254,7 +267,7 @@ def main(req: func.HttpRequest) -> func.HttpResponse:
         # === Get request parameters ===
         project_no = req.params.get("project_no")
         workorder_code = req.params.get("workorder_code")
-        from_days_ago = int(req.params.get("from_days_ago", 7))
+        from_days_ago = int(req.params.get("from_days_ago", 14))
 
         # Default: last 7 days, page=1
         to_dt = datetime.utcnow()
